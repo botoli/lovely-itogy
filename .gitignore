@@ -1,0 +1,10 @@
+node_modules/
+dist/
+private/
+data/
+public/data/
+public/assets/private/
+messages.json
+*.sqlite*
+playwright-report/
+test-results/
